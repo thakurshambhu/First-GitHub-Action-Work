@@ -1,0 +1,11 @@
+name: Sam Thakur
+on: 
+    push: 
+     branches: [main]
+jobs:
+  Demo:
+    runs-on: ubuntu-latest
+    steps:
+     - name: greetings
+       run: echo "Hello wold"
+      
